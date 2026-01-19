@@ -1,0 +1,13 @@
+{
+  "name": "enphase-playwright",
+  "version": "1.0.0",
+  "description": "Automate Enlighten profile button clicks using Playwright",
+  "main": "scripts/change-profile.js",
+  "scripts": {
+    "start": "node scripts/change-profile.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.43.0"
+  }
+}
+
